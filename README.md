@@ -83,6 +83,16 @@ Vendor Performance Analysis/
 
 ---
 
+## 📈 Dashboard Preview
+
+![Vendor Performance Dashboard](Dashboard/vendor_performance.jpg)
+
+### Vendor Performance Dashboard
+
+![Vendor Performance Dashboard](Dashboard/vendor_performance.jpg)
+
+---
+
 ## ⚡ Usage
 
 1. Download the dataset from Kaggle (see Dataset section).
