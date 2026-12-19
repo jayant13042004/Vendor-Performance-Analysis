@@ -87,10 +87,6 @@ Vendor Performance Analysis/
 
 ![Vendor Performance Dashboard](Dashboard/vendor_performance.jpg)
 
-### Vendor Performance Dashboard
-
-![Vendor Performance Dashboard](Dashboard/vendor_performance.jpg)
-
 ---
 
 ## ⚡ Usage
