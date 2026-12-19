@@ -10,7 +10,6 @@ This project focuses on **evaluating vendor performance** through **data-driven 
 * **SQLite**: Database management
 * **Power BI**: Interactive dashboards and visualizations
 * **Excel**: Data preprocessing and analysis
-* **Figma**: Dashboard prototyping
 * **Git/GitHub**: Version control
 
 ---
